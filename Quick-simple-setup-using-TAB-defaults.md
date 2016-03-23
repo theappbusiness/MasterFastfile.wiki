@@ -88,6 +88,6 @@ $ fastlane hockey_no_test
 ```
 
 
-[Next: Supporting multiple environments](MultipleEnvironments)
+[Next: Supporting multiple environments](Supporting-multiple-environments)
 
 [Home](Home)
