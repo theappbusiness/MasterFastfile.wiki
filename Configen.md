@@ -1,5 +1,3 @@
-#Configen
-
 The `configen` script requires the following arguments:
 
 * The path to the property list to take settings from
