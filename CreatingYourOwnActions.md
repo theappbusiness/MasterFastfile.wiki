@@ -1,5 +1,3 @@
-# Creating your own actions
-
 If you cant find an prebaked action to perform a task it is possible to define your own. Please make sure an action doesnt already exist however, there is already a pretty extensive list of actions that covers most scenarios. When we create our own action its code that we have to maintain and manage theres no point reinventing the wheel.
 
 That being said it is sometimes inevitable that we have to create our own actions. In this case the easiest thing to do is to use the following command to generate the skeleton code for the action
