@@ -1,5 +1,3 @@
-# Defining your own lanes
-
 Defining your own lane is super easy. Just head to your fastfile and add the following
 
 ```
