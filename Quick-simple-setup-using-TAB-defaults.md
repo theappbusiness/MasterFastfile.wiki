@@ -5,7 +5,7 @@ The following describes the easiest, quickest way to setup fastlane for your awe
 To setup your project to use the master Fastfile go to your project root directory and run the following command
 
 ```
-$ curl https://bitbucket.org/theappbusiness/tabfastlanemaster-ios/raw/bdc99a6bc47562c5bd5c9a16a25ea9cd6d8b6cb3/setup.sh | sh
+$ curl https://raw.githubusercontent.com/theappbusiness/MasterFastfile/master/setup.sh | sh
 ```
 
 This will download and execute a small shell script which will create all the necessary default files.
