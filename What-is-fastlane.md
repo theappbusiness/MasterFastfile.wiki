@@ -50,6 +50,6 @@ end
 
 We define our lanes in a file known as a Fastfile. This file also contains any helper functions we might need.
 
-[Next: Quick simple setup using TAB defaults](SetupTABDefaults)
+[Next: Quick simple setup using TAB defaults](Quick-simple-setup-using-TAB-defaults)
 
 [Home](Home)
