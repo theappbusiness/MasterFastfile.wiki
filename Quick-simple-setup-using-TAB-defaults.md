@@ -1,5 +1,3 @@
-# Quick simple setup using TAB defaults
-
 The following describes the easiest, quickest way to setup fastlane for your awesome iOS project. First things first make sure you have fastlane added to your Gemfile or at least on your local machine.
 
 ## Setting up your Fastfile and Appfile
