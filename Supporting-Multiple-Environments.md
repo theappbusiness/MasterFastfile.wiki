@@ -23,6 +23,6 @@ A handy trick if we want to set the bundle ID differently based on which environ
 app_identifier = ENV['APP_ID']
 ```
 
-[Next: Defining your own lanes](DefiningYourOwnLanes)
+[Next: Defining your own lanes](Defining-your-own-lanes)
 
 [Home](Home)
