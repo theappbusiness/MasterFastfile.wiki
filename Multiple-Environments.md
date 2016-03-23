@@ -1,5 +1,3 @@
-# Supporting multiple environments
-
 Often in projects we want to do things slightly differently depending on what environment we are in. We can support this in fastlane by creating multiple .env files. A typical project setup will include the following .env files
 
 * .env.prod
