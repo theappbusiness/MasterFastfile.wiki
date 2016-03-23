@@ -1,4 +1,3 @@
-# TAB Fastlane Handbook
 
 Welcome to the TAB Fastlane Handbook your one stop handy guide to all things fastlane at TAB. This guide aims to cover the following
 
