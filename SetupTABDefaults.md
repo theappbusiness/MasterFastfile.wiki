@@ -38,30 +38,36 @@ Before we can run our any of our lanes we need to set up our environment. This f
 ENV_VARIABLE_NAME=value
 ```
 
+To complete setup fill in the variables created for you in the .env files created by the shell script. Each variable has a short description of the nature of the variable and the following section acts as a reference for more details
+
 #### Fastlane Environment variables
 
-###### GYM_SCHEME
-Name of xcode scheme to build REQUIRED
-###### GYM_CODE_SIGNING_IDENTITY
-Code Signing identity to uses (a.k.a "iPhone Distribution: The App Business LTD") REQUIRED
-######FL_HOCKEY_TEAMS
-Hockey team that has access to app (normally 23022)
-######FL_HOCKEY_API_TOKEN
-Your Hockey API token REQUIRED
-######FL_HOCKEY_NOTIFY
-1 to email hockey team that new build is ready 0 to not notify
-######FL_HOCKEY_PUBLIC_IDENTIFIER
-Hockey App ID REQUIRED
-######FL_UPDATE_PLIST_DISPLAY_NAME
-The display name of your app FL_UPDATE_PLIST_PATH must also be set
-######FL_UPDATE_PLIST_PATH
+###### GYM_SCHEME - REQUIRED
+Name of xcode scheme to build
+###### GYM_CODE_SIGNING_IDENTITY - REQUIRED
+Code Signing identity to uses (a.k.a "iPhone Distribution: The App Business LTD")
+###### FL_HOCKEY_TEAMS - REQUIRED
+Hockey team that has access to app (normally 23022) REQUIRED
+###### FL_HOCKEY_API_TOKEN - REQUIRED
+Your Hockey API token
+###### FL_UPDATE_PLIST_PATH - REQUIRED
 The path to your app Info.plist
+###### FL_UPDATE_PLIST_APP_IDENTIFIER - REQUIRED
+The value for the app bundle ID
+###### FL_HOCKEY_PUBLIC_IDENTIFIER - REQUIRED
+Hockey App ID
+###### FL_HOCKEY_OWNER_ID - REQUIRED
+ID of the organisation or individual who owns the app
+###### FL_HOCKEY_NOTIFY
+1 to email hockey team that new build is ready 0 to not notify
+###### FL_UPDATE_PLIST_DISPLAY_NAME
+The display name of your app
+
 
 #### TAB Environment variables
 
-###### ICON_OVERLAY_ASSETS_BUNDLE
-Location of Assets.xcassets REQUIRED if ICON_OVERLAY_SOURCE_PATH not set
-
+###### ICON_OVERLAY_ASSETS_BUNDLE - REQUIRED
+Location of Assets.xcassets can be replaced by ICON_OVERLAY_SOURCE_PATH if not using xcassets.
 ######ICON_OVERLAY_SOURCE_PATH
 Loaction of AppIcons when not using xcassets REQUIRED if ICON_OVERLAY_ASSETS_BUNDLE not set
 

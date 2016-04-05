@@ -19,10 +19,10 @@ Note that we just type the text after the second ```.``` we dont need the ```.en
 
 ###Setting the app bundle identifier based on environment
 
-A handy trick if we want to set the bundle ID differently based on which environment we are in is to declare an ```APP_ID``` environment variable in our .env files and replace the contents of our Appfile with the following
+A handy trick if we want to set the bundle ID differently based on which environment we are in is use the ```FL_UPDATE_PLIST_APP_IDENTIFIER``` environment variable declared in our .env files and replace the contents of our Appfile with the following
 
 ```
-app_identifier = ENV['APP_ID']
+app_identifier = ENV['FL_UPDATE_PLIST_APP_IDENTIFIER']
 ```
 
 [Next: Defining your own lanes](DefiningYourOwnLanes)
