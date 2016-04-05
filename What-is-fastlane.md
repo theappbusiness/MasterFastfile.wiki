@@ -1,5 +1,3 @@
-## What is fastlane?
-
 Fastlane is a continuous delivery tool for iOS and android apps. It started of as just an iOS delivery tool and therefore offers a much richer set of functionality for iOS apps.
 
 Fastlane itself is written in ruby and can be installed using ruby gems
@@ -52,6 +50,6 @@ end
 
 We define our lanes in a file known as a Fastfile. This file also contains any helper functions we might need.
 
-[Next: Quick simple setup using TAB defaults](SetupTABDefaults)
+[Next: Quick simple setup using TAB defaults](Quick-simple-setup-using-TAB-defaults)
 
 [Home](Home)

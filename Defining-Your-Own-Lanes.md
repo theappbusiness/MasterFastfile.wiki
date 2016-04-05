@@ -1,5 +1,3 @@
-# Defining your own lanes
-
 Defining your own lane is super easy. Just head to your fastfile and add the following
 
 ```
@@ -25,6 +23,6 @@ The lanes defined in the TABMasterFastfile are fairly customizable but if you ha
 override_lane :hockey do
 end
 ```
-[Next: Creating your own actions](CreatingYourOwnActions)
+[Next: Creating your own actions](Creating-your-own-actions)
 
 [Home](Home)

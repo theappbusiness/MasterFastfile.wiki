@@ -1,5 +1,3 @@
-# Supporting multiple environments
-
 Often in projects we want to do things slightly differently depending on what environment we are in. We can support this in fastlane by creating multiple .env files. A typical project setup will include the following .env files
 
 * .env.prod
@@ -25,6 +23,6 @@ A handy trick if we want to set the bundle ID differently based on which environ
 app_identifier = ENV['FL_UPDATE_PLIST_APP_IDENTIFIER']
 ```
 
-[Next: Defining your own lanes](DefiningYourOwnLanes)
+[Next: Defining your own lanes](Defining-your-own-lanes)
 
 [Home](Home)
