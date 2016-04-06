@@ -45,7 +45,7 @@ Name of xcode scheme to build
 ###### GYM_CODE_SIGNING_IDENTITY - REQUIRED
 Code Signing identity to use
 ###### FL_HOCKEY_TEAMS - REQUIRED
-Hockey team that has access to app (normally 23022)
+Hockey team that has access to app 
 ###### FL_HOCKEY_API_TOKEN - REQUIRED
 Your Hockey API token
 ###### FL_UPDATE_PLIST_PATH - REQUIRED
@@ -70,7 +70,7 @@ Location of Assets.xcassets can be replaced by ICON_OVERLAY_SOURCE_PATH if not u
 Loaction of AppIcons when not using xcassets REQUIRED if ICON_OVERLAY_ASSETS_BUNDLE not set
 
 ###### XCODE_PATH
-For jenkins use, sets the xcode app to use, current acceptable values are as follows "/Applications/Xcode7.2.app", "/Applications/Xcode7.1.1.app", "/Applications/Xcode.app" REQUIRED if jenkins
+Path to Xcode app to use
 
 ###### TAB_USE_TIME_FOR_BUILD_NUMBER
 Boolean value if set to true will set the apps build number to the current time.
