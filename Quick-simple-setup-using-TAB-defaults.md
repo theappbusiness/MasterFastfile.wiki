@@ -43,7 +43,7 @@ To complete setup fill in the variables created for you in the .env files create
 ###### GYM_SCHEME - REQUIRED
 Name of xcode scheme to build
 ###### GYM_CODE_SIGNING_IDENTITY - REQUIRED
-Code Signing identity to uses (a.k.a "iPhone Distribution: The App Business LTD")
+Code Signing identity to use
 ###### FL_HOCKEY_TEAMS - REQUIRED
 Hockey team that has access to app (normally 23022)
 ###### FL_HOCKEY_API_TOKEN - REQUIRED
