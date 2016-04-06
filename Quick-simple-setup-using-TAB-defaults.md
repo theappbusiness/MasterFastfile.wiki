@@ -45,7 +45,7 @@ Name of xcode scheme to build
 ###### GYM_CODE_SIGNING_IDENTITY - REQUIRED
 Code Signing identity to uses (a.k.a "iPhone Distribution: The App Business LTD")
 ###### FL_HOCKEY_TEAMS - REQUIRED
-Hockey team that has access to app (normally 23022) REQUIRED
+Hockey team that has access to app (normally 23022)
 ###### FL_HOCKEY_API_TOKEN - REQUIRED
 Your Hockey API token
 ###### FL_UPDATE_PLIST_PATH - REQUIRED
