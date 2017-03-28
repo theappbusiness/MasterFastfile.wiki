@@ -60,13 +60,16 @@ ID of the organisation or individual who owns the app
 1 to email hockey team that new build is ready 0 to not notify
 ###### FL_UPDATE_PLIST_DISPLAY_NAME
 The display name of your app
-
+###### FL_PROJECT_SIGNING_PROJECT_PATH
+Path to your project file (not workspace), If this and `FL_PROJECT_TEAM_ID` are set all MasterFastfile builds will explicitly set the TEAM ID used to build the app.
+###### FL_PROJECT_TEAM_ID
+Team ID you want to set. If this and `FL_PROJECT_TEAM_ID` are set all MasterFastfile builds will explicitly set the TEAM ID used to build the app.
 
 #### TAB Environment variables
 
 ###### ICON_OVERLAY_ASSETS_BUNDLE - REQUIRED
 Location of Assets.xcassets can be replaced by ICON_OVERLAY_SOURCE_PATH if not using xcassets.
-######ICON_OVERLAY_SOURCE_PATH
+###### ICON_OVERLAY_SOURCE_PATH
 Loaction of AppIcons when not using xcassets REQUIRED if ICON_OVERLAY_ASSETS_BUNDLE not set
 
 ###### XCODE_PATH
